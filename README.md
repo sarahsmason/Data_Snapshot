@@ -46,6 +46,14 @@ Results saved to: C:\Users\you\Documents\sales_snapshot.csv
 - You're asked before an existing file is replaced.
 - The saved file has one row per column, then the file totals at the end.
 
+## Sample data
+`sample_data.csv` is a made-up test file of 15,000 store orders (11 columns). It has gaps and messy values on purpose, so every part of the report has something to show:
+- blank fields, plus `NA`, `N/A` and `NULL` markers
+- names that are only spaces, or have extra spaces around them
+- whole numbers, decimals, True/False values and text
+- optional columns that are mostly blank (`discount`, `notes`, `legacy_code`)
+- 5 fully blank rows
+
 ## What the numbers mean
 - **Null:** a blank field, or a missing marker like `NA`, `N/A`, `NULL`, `NaN`, `None` or `#N/A`.
 - **Empty:** a field with only spaces.
