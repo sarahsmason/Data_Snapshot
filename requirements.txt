@@ -1,2 +1,4 @@
-pandas>=1.0.0
-prompt_toolkit>=3.0.0  # optional
+# No packages are required: DataSnapshot runs on standard Python 3.10+.
+# Optional extras:
+pandas>=2.0          # used automatically for large, mostly-numeric files
+prompt_toolkit>=3.0  # tab completion when typing a file path
