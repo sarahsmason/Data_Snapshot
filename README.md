@@ -78,7 +78,7 @@ MIT. See [LICENSE](LICENSE).
 
 ## Updates
 **v2.0 (2026-12-12)**
-- Runs on standard Python. pandas is now optional and used only where it's faster.
+- Runs on standard Python. Pandas is now optional and used only where it's faster to optimize performance (large files).
 - Added a prompt to save the results to CSV after the report. Saved files now include the file totals.
 - Handles Windows files with accented characters, empty files, bad rows and quoted paths without crashing.
 - Shows each column's type, and splits the report into three short tables.
